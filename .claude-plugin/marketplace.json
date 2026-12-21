@@ -1,0 +1,17 @@
+{
+  "name": "cream-dachshund-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "A live pixel-art theme for the Claude Code desktop app: a cream long-haired dachshund puppy on a dock by a sunny lake."
+  },
+  "plugins": [
+    {
+      "name": "cream-dachshund-live",
+      "source": "./",
+      "description": "A cream long-haired dachshund puppy lying on a dock by a sunny lake, in live pixel art. Its eyes follow your pointer, and a click sends up hearts."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "cream-dachshund-live",
+  "version": "0.1.0",
+  "description": "A cream long-haired dachshund puppy lying on a wooden dock by a lake on a bright afternoon, in pixel art, drawn live on your graphics card. Chin on its paws, long feathery ears, dark eyes, a black nose, and a teal collar: it blinks, its ears lift in the breeze, and its tail sweeps the boards. Behind it the lake sparkles, a duck leads three ducklings past, a little sailboat crosses under the far shore, clouds drift, and a blue butterfly flutters about. Move the pointer over the margins and the puppy's eyes and the butterfly follow it, and press to make the puppy perk up with its tongue out, wag hard, and send up hearts. With quiet sound you can turn on.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/cream-dachshund-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "dachshund",
+    "dog",
+    "puppy",
+    "pixel-art",
+    "cute",
+    "lake",
+    "live"
+  ],
+  "repository": "https://github.com/claudefoliothemes/cream-dachshund-live"
+}
